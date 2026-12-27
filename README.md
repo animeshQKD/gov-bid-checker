@@ -20,7 +20,7 @@ eligibility.
 before the run in three separate Claude conversations (a draft, a review, and a blind spot-check of three notices)
 and frozen by SHA-256; the checker never saw them, and nothing was changed after the result.
 
-| | |
+| Measure | Result |
 |---|---|
 | refused as too large for the app's limits | 4 of 20 solicitations |
 | criteria found, on the 16 checked | 103 of 251 (41 %) |
