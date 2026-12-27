@@ -1,0 +1,117 @@
+{
+ "company": {
+  "Name": "Firm B (invented for testing)",
+  "Date established": "2019-05-15",
+  "SAM.gov registration active": "Yes",
+  "SAM.gov registration expires": "2027-05-31",
+  "Average annual receipts (USD)": "3200000",
+  "Average number of employees": "24",
+  "Bids as a joint venture": "No",
+  "Facility clearance": "None",
+  "Office states": "GA, SC"
+ },
+ "declarations": {
+  "Debarred, suspended or proposed for debarment": "No",
+  "Inverted domestic corporation": "No",
+  "Provides or uses covered telecommunications equipment or services": "No",
+  "Unpaid federal tax liability assessed": "No",
+  "Felony conviction in the last 24 months": "No"
+ },
+ "NAICS": [
+  {
+   "Code": "238220",
+   "Primary": "Yes",
+   "Small under this code": "Yes"
+  },
+  {
+   "Code": "238290",
+   "Primary": "No",
+   "Small under this code": "Yes"
+  },
+  {
+   "Code": "485991",
+   "Primary": "No",
+   "Small under this code": "Yes"
+  },
+  {
+   "Code": "541611",
+   "Primary": "No",
+   "Small under this code": "Yes"
+  },
+  {
+   "Code": "561720",
+   "Primary": "No",
+   "Small under this code": "Yes"
+  }
+ ],
+ "Statuses": [
+  {
+   "Program": "SDVOSB",
+   "Holds": "Yes",
+   "Certified by": "SBA",
+   "Valid until": "2028-02-28"
+  },
+  {
+   "Program": "VOSB",
+   "Holds": "Yes",
+   "Certified by": "SBA",
+   "Valid until": "2028-02-28"
+  }
+ ],
+ "Past performance": [
+  {
+   "Client": "Federal agency F (invented)",
+   "Client kind": "Federal",
+   "Description": "wheelchair transportation for patients",
+   "NAICS": "485991",
+   "PSC": "",
+   "Value (USD)": "750000",
+   "Start date": "2024-03-01",
+   "End date": "",
+   "Role": "Prime",
+   "Rating": ""
+  },
+  {
+   "Client": "Federal agency G (invented)",
+   "Client kind": "Federal",
+   "Description": "toilet and sink replacement, plumbing",
+   "NAICS": "238220",
+   "PSC": "",
+   "Value (USD)": "180000",
+   "Start date": "2023-05-01",
+   "End date": "2024-02-29",
+   "Role": "Subcontractor",
+   "Rating": ""
+  },
+  {
+   "Client": "Federal agency H (invented)",
+   "Client kind": "Federal",
+   "Description": "elevator inspections and Category 5 tests",
+   "NAICS": "238290",
+   "PSC": "",
+   "Value (USD)": "260000",
+   "Start date": "2022-06-01",
+   "End date": "2025-05-31",
+   "Role": "Prime",
+   "Rating": ""
+  }
+ ],
+ "Certifications": [],
+ "Staff": [
+  {
+   "Role": "QEI-certified inspector",
+   "Count": "2",
+   "Years of experience": "6",
+   "Licences or certifications": "QEI certificate",
+   "Clearance": ""
+  },
+  {
+   "Role": "Project manager",
+   "Count": "1",
+   "Years of experience": "9",
+   "Licences or certifications": "",
+   "Clearance": ""
+  }
+ ],
+ "Authorisations": []
+}

@@ -1,0 +1,11 @@
+# The app (grows with each phase)
+python-dotenv             # .env (SAM_API_KEY and the model keys)
+pymupdf                   # PDF text and OCR (AGPL-3.0, D8); 2.2 on both computers on 2026-12-17
+openpyxl                  # Excel attachments, later the Excel export
+numpy                     # ocr.py
+pillow                    # ocr.py
+langchain-core            # llm.py, the model chain (project 5)
+langchain-openai          # Hugging Face router (OpenAI-compatible) and the development-only OpenAI key
+langchain-groq            # Groq free tier
+traceground==0.2.0        # writer.py: the memo checked against the matrix, no model (project 3; MIT)
+gradio[mcp]>=6.34,<7      # app.py, the page and its two MCP tools; Apache-2.0

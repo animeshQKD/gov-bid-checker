@@ -1,0 +1,167 @@
+{
+ "company": {
+  "Name": "Firm A (invented for testing)",
+  "Date established": "2009-03-02",
+  "SAM.gov registration active": "Yes",
+  "SAM.gov registration expires": "2027-09-30",
+  "Average annual receipts (USD)": "9500000",
+  "Average number of employees": "85",
+  "Bids as a joint venture": "No",
+  "Facility clearance": "None",
+  "Office states": "VA, MD, FL"
+ },
+ "declarations": {
+  "Debarred, suspended or proposed for debarment": "No",
+  "Inverted domestic corporation": "No",
+  "Provides or uses covered telecommunications equipment or services": "No",
+  "Unpaid federal tax liability assessed": "No",
+  "Felony conviction in the last 24 months": "No"
+ },
+ "NAICS": [
+  {
+   "Code": "561720",
+   "Primary": "Yes",
+   "Small under this code": "Yes"
+  },
+  {
+   "Code": "561990",
+   "Primary": "No",
+   "Small under this code": "Yes"
+  },
+  {
+   "Code": "541611",
+   "Primary": "No",
+   "Small under this code": "Yes"
+  },
+  {
+   "Code": "541612",
+   "Primary": "No",
+   "Small under this code": "Yes"
+  },
+  {
+   "Code": "541330",
+   "Primary": "No",
+   "Small under this code": "Yes"
+  },
+  {
+   "Code": "238220",
+   "Primary": "No",
+   "Small under this code": "Yes"
+  },
+  {
+   "Code": "238290",
+   "Primary": "No",
+   "Small under this code": "Yes"
+  },
+  {
+   "Code": "811310",
+   "Primary": "No",
+   "Small under this code": "Yes"
+  }
+ ],
+ "Statuses": [],
+ "Past performance": [
+  {
+   "Client": "Federal agency A (invented)",
+   "Client kind": "Federal",
+   "Description": "janitorial services, two office buildings",
+   "NAICS": "561720",
+   "PSC": "",
+   "Value (USD)": "1200000",
+   "Start date": "2023-10-01",
+   "End date": "2026-09-30",
+   "Role": "Prime",
+   "Rating": "Very Good"
+  },
+  {
+   "Client": "Federal agency B (invented)",
+   "Client kind": "Federal",
+   "Description": "facility maintenance and repair, HVAC and plumbing",
+   "NAICS": "238220",
+   "PSC": "",
+   "Value (USD)": "2400000",
+   "Start date": "2022-04-01",
+   "End date": "2025-03-31",
+   "Role": "Prime",
+   "Rating": ""
+  },
+  {
+   "Client": "State agency C (invented)",
+   "Client kind": "State",
+   "Description": "compensation analysis and HR consulting",
+   "NAICS": "541612",
+   "PSC": "",
+   "Value (USD)": "600000",
+   "Start date": "2024-07-01",
+   "End date": "",
+   "Role": "Prime",
+   "Rating": ""
+  },
+  {
+   "Client": "Federal agency D (invented)",
+   "Client kind": "Federal",
+   "Description": "administrative support and data entry",
+   "NAICS": "541611",
+   "PSC": "",
+   "Value (USD)": "900000",
+   "Start date": "2021-01-15",
+   "End date": "2024-01-14",
+   "Role": "Subcontractor",
+   "Rating": ""
+  },
+  {
+   "Client": "Commercial client E (invented)",
+   "Client kind": "Commercial",
+   "Description": "electrical inspection and testing",
+   "NAICS": "238290",
+   "PSC": "",
+   "Value (USD)": "350000",
+   "Start date": "2025-02-01",
+   "End date": "2026-01-31",
+   "Role": "Prime",
+   "Rating": ""
+  }
+ ],
+ "Certifications": [
+  {
+   "Name": "ISO 9001:2015",
+   "State": "",
+   "Valid until": "2028-01-31"
+  },
+  {
+   "Name": "CMMC Level 2 (Self)",
+   "State": "",
+   "Valid until": "2027-11-30"
+  }
+ ],
+ "Staff": [
+  {
+   "Role": "Contract Manager",
+   "Count": "1",
+   "Years of experience": "16",
+   "Licences or certifications": "PMP",
+   "Clearance": ""
+  },
+  {
+   "Role": "Quality Control Manager",
+   "Count": "1",
+   "Years of experience": "12",
+   "Licences or certifications": "",
+   "Clearance": ""
+  },
+  {
+   "Role": "Licensed electrician",
+   "Count": "4",
+   "Years of experience": "8",
+   "Licences or certifications": "state electrical licence",
+   "Clearance": ""
+  }
+ ],
+ "Authorisations": [
+  {
+   "Kind": "Authorised reseller",
+   "Manufacturer": "Bluebeam",
+   "Valid until": "2027-12-31"
+  }
+ ]
+}

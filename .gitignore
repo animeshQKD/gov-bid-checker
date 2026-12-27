@@ -1,0 +1,37 @@
+# secrets (SAM_API_KEY, HF_TOKEN, GROQ_API_KEY, the development OpenAI key): never committed
+.env
+# users' documents and anything derived from them: never committed
+data/
+uploads/
+logs/
+results/
+# real SAM.gov notices, their attachments and everything written from them (the held-out answers too):
+# only on the laptop, never published (DECISIONS.md, D10)
+documents/
+# no solicitation file anywhere: the tests make their own synthetic ones, and a notice kept elsewhere in the
+# folder must never be committed by "git add ."
+*.pdf
+*.doc
+*.docx
+*.xls
+*.zip
+# screenshots and pictures of the app or of a document
+*.png
+*.jpg
+*.jpeg
+# Excel files the app writes (a real firm's matrix must never be committed); the profile template and the
+# invented sample profiles get their own ! lines when they are made
+*.xlsx
+# Tesseract's language file for OCR, fetched by script (python fetch_ocr_data.py)
+tessdata/
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+# terminal output and logs of local runs: they hold passages of the notices, profiles and the answers
+# written for measuring
+*.txt
+!requirements.txt
+!samples/tiny_solicitation.txt
+!requirements-dev.txt

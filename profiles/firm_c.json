@@ -1,0 +1,105 @@
+{
+ "company": {
+  "Name": "Firm C (invented for testing)",
+  "Date established": "2021-08-01",
+  "SAM.gov registration active": "Yes",
+  "SAM.gov registration expires": "2027-01-10",
+  "Average annual receipts (USD)": "22600000",
+  "Average number of employees": "140",
+  "Bids as a joint venture": "No",
+  "Facility clearance": "None",
+  "Office states": "TX"
+ },
+ "declarations": {
+  "Debarred, suspended or proposed for debarment": "No",
+  "Inverted domestic corporation": "No",
+  "Provides or uses covered telecommunications equipment or services": "Not answered",
+  "Unpaid federal tax liability assessed": "No",
+  "Felony conviction in the last 24 months": "No"
+ },
+ "NAICS": [
+  {
+   "Code": "561720",
+   "Primary": "Yes",
+   "Small under this code": "No"
+  },
+  {
+   "Code": "561990",
+   "Primary": "No",
+   "Small under this code": "Not sure"
+  },
+  {
+   "Code": "541612",
+   "Primary": "No",
+   "Small under this code": "Yes"
+  }
+ ],
+ "Statuses": [
+  {
+   "Program": "SDVOSB",
+   "Holds": "Applied",
+   "Certified by": "",
+   "Valid until": ""
+  }
+ ],
+ "Past performance": [
+  {
+   "Client": "Federal agency J (invented)",
+   "Client kind": "Federal",
+   "Description": "janitorial services, a training center",
+   "NAICS": "561720",
+   "PSC": "",
+   "Value (USD)": "2100000",
+   "Start date": "2021-10-01",
+   "End date": "2023-09-30",
+   "Role": "Prime",
+   "Rating": ""
+  },
+  {
+   "Client": "Federal agency K (invented)",
+   "Client kind": "Federal",
+   "Description": "role players for emergency exercises",
+   "NAICS": "561990",
+   "PSC": "",
+   "Value (USD)": "400000",
+   "Start date": "2022-07-01",
+   "End date": "2023-06-30",
+   "Role": "Prime",
+   "Rating": ""
+  },
+  {
+   "Client": "Commercial client L (invented)",
+   "Client kind": "Commercial",
+   "Description": "custodial services, retail stores",
+   "NAICS": "561720",
+   "PSC": "",
+   "Value (USD)": "1500000",
+   "Start date": "2024-01-01",
+   "End date": "",
+   "Role": "Prime",
+   "Rating": ""
+  }
+ ],
+ "Certifications": [
+  {
+   "Name": "ISO 9001:2015",
+   "State": "",
+   "Valid until": "2026-10-31"
+  },
+  {
+   "Name": "CMMC Level 1 (Self)",
+   "State": "",
+   "Valid until": "2027-06-30"
+  }
+ ],
+ "Staff": [
+  {
+   "Role": "Quality Control Manager",
+   "Count": "1",
+   "Years of experience": "4",
+   "Licences or certifications": "",
+   "Clearance": ""
+  }
+ ],
+ "Authorisations": []
+}
