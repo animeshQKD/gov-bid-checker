@@ -1258,3 +1258,10 @@ over Animesh's key in the Space's secrets.
   tool's description, and the plain advice to read the solicitation in full; no change on the strength of the
   held-out results (working rule 12). Improving the checker is left to a later version, developed on the
   development notices only and measured on a fresh held-out round (this one is spent).
+* 2026-12-27, published (Animesh, from his computer): the private Space animeshQKD/gov-bid-checker updated with the
+  measured card (`deploy_space.py --private --github ...`); the code pushed to the GitHub repository
+  animeshQKD/gov-bid-checker (commit 151d79a, the first; 2169142, the README table's header row), its About box
+  filled; then the repository and the Space made public. On the public Space, `try_mcp.py check` with the invented
+  sample listed the tools as gov_bid_checker_search_notices and gov_bid_checker_check_solicitation and gave the same
+  result as on the laptop: Bid only after checking, 5 rows (3 Met, 1 Unclear, 1 To submit), 3 model calls. No
+  search was run on the Space (D16: Animesh's SAM.gov key stays on his laptop).
